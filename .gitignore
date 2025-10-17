@@ -1,22 +1,82 @@
 ### AL ###
-#Template for AL projects for Dynamics 365 Business Central
-#launch.json folder
+# Template for AL projects for Dynamics 365 Business Central
+# launch.json folder
 .vscode/
-#Cache folder
+# Cache folder
 .alcache/
-#Symbols folder
+# Symbols folder
 .alpackages/
-#Snapshots folder
+# Snapshots folder
 .snapshots/
-#Testing Output folder
+# Testing Output folder
 .output/
-#Extension App-file
+# Extension App-file
 *.app
-#Rapid Application Development File
+# Rapid Application Development File
 rad.json
-#Translation Base-file
+# Translation Base-file
 *.g.xlf
-#License-file
+# License-file
 *.flf
-#Test results file
+# Test results file
 TestResults.xml
+
+# --- Project-specific ignores (Python backend + Node subproject) ---
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+build/
+dist/
+*.egg-info/
+eggs/
+develop-eggs/
+*.egg
+wheelhouse/
+*.manifest
+*.spec
+
+
+
+# Local settings / secrets
+.env
+.env.*
+user_info.json
+user_app/user_info.json
+
+# Logs
+*.log
+logs/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# npm cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# JetBrains IDEs
+.idea/
+
+# OS generated files
+ehthumbs.db
+Icon\r
